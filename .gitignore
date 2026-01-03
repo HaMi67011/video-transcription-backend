@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+
+# Whisper / Torch
+*.pt
+*.bin
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# Uploads / temp
+uploads/
+tmp/
+
